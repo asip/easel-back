@@ -107,7 +107,7 @@ GEM
     aws-sdk-kms (1.145.0)
       aws-sdk-core (~> 3, >= 3.270.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-s3 (1.245.2)
+    aws-sdk-s3 (1.246.0)
       aws-sdk-core (~> 3, >= 3.269.0)
       aws-sdk-kms (~> 1)
       aws-sigv4 (~> 1.5)
@@ -627,7 +627,7 @@ PLATFORMS
 DEPENDENCIES
   alba (= 4.0.3)
   annotaterb (~> 4.26.0)
-  aws-sdk-s3 (~> 1.245.2)
+  aws-sdk-s3 (~> 1.246.0)
   bootsnap (~> 1.26.2)
   brakeman (~> 8.1.1)
   bullet (~> 8.3.1)

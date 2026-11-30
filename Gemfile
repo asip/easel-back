@@ -41,7 +41,7 @@ gem "rails_vite", "~> 0.4.0"
 gem "view_component", "~> 4.25.0"
 
 # Shrine
-gem "aws-sdk-s3", "~> 1.245.2"
+gem "aws-sdk-s3", "~> 1.246.0"
 gem "ruby-vips", "~> 2.3.0"
 gem "image_processing", "~> 2.2.2"
 gem "marcel", "~> 1.2.1"
