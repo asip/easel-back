@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "watch:ts": "tsc-watch --noClear -p tsconfig.json",
-    "lint": "eslint --fix './app/frontend/**/*.{js,ts}' & eslint --fix './doc/types/**/*.{js,ts}'",
+    "lint": "(oxlint || true) && eslint --fix './app/frontend/**/*.{js,ts}' & eslint --fix './doc/types/**/*.{js,ts}'",
     "markuplint": "markuplint './app/**/**/*.erb'",
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check"
@@ -24,8 +24,10 @@
     "@types/toastify-js": "^1.12.4",
     "daisyui": "^5.8.3",
     "eslint": "^10.16.0",
+    "eslint-plugin-oxlint": "^1.96.0",
     "markuplint": "^5.6.1",
     "oxfmt": "^0.80.0",
+    "oxlint": "^1.96.0",
     "rails-vite-plugin": "^0.4.0",
     "sass-embedded": "^1.108.2",
     "tailwindcss": "4.3.5",
