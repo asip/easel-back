@@ -1,1 +1,1 @@
-export { useToastify } from './use-toastify'
+export { useToastify } from './toastify'
