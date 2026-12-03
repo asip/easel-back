@@ -41,7 +41,7 @@ gem "rails_vite", "~> 0.4.0"
 gem "view_component", "~> 4.25.0"
 
 # Shrine
-gem "aws-sdk-s3", "~> 1.246.0"
+gem "aws-sdk-s3", "~> 1.246.1"
 gem "ruby-vips", "~> 2.3.0"
 gem "image_processing", "~> 2.2.2"
 gem "marcel", "~> 1.2.1"
@@ -51,7 +51,7 @@ gem "shrine", "~> 3.11.1"
 gem "imgproxy", "~> 3.0.0", require: false
 
 # i18n
-gem "rails-i18n", "~> 8.1.0"
+gem "rails-i18n", "~> 8.1.1"
 
 # error page handling
 gem "rambulance", "~> 3.3.0"
@@ -62,7 +62,7 @@ gem "devise-jwt", "0.13.0"
 gem "devise-i18n", "1.16.1"
 gem "omniauth-google-oauth2", "1.2.3"
 
-gem "googleauth", "~> 1.17.8"
+gem "googleauth", "~> 1.17.9"
 
 # settings
 gem "config", "~> 5.6.1"

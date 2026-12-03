@@ -21,8 +21,8 @@ importers:
         specifier: ^3.6.0-rc.17
         version: 3.6.0-rc.17
       lucide-static:
-        specifier: ^1.85.0
-        version: 1.85.0
+        specifier: ^1.86.0
+        version: 1.86.0
       toastify-js:
         specifier: ^1.12.0
         version: 1.12.0
@@ -31,11 +31,11 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))
       '@markuplint/erb-parser':
-        specifier: 5.7.0
-        version: 5.7.0(supports-color@8.1.1)
+        specifier: 5.8.0
+        version: 5.8.0(supports-color@8.1.1)
       '@tailwindcss/vite':
         specifier: 4.3.5
-        version: 4.3.5(vite@8.4.0(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2))
+        version: 4.3.5(vite@8.4.1(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2))
       '@types/toastify-js':
         specifier: ^1.12.4
         version: 1.12.4
@@ -49,8 +49,8 @@ importers:
         specifier: ^1.96.0
         version: 1.96.0(oxlint@1.96.0)
       markuplint:
-        specifier: ^5.7.0
-        version: 5.7.0(supports-color@8.1.1)
+        specifier: ^5.8.0
+        version: 5.8.0(supports-color@8.1.1)
       oxfmt:
         specifier: ^0.81.0
         version: 0.81.0
@@ -59,7 +59,7 @@ importers:
         version: 1.96.0
       rails-vite-plugin:
         specifier: ^0.4.0
-        version: 0.4.0(vite@8.4.0(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2))
+        version: 0.4.0(vite@8.4.1(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2))
       sass-embedded:
         specifier: ^1.108.2
         version: 1.108.2
@@ -76,17 +76,17 @@ importers:
         specifier: ^8.74.0
         version: 8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       vite:
-        specifier: ^8.4.0
-        version: 8.4.0(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)
+        specifier: ^8.4.1
+        version: 8.4.1(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)
 
 packages:
 
-  '@babel/code-frame@7.29.7':
-    resolution: {integrity: sha512-Aup7aUOfpbAUg2ROOJN6Iw5f9DMBlzu0mIkm/malLQFN/YQgO48wCj0Kxa3sEHJvPVFg7siR+qRInwXd2qhQKw==}
+  '@babel/code-frame@7.29.17':
+    resolution: {integrity: sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/helper-validator-identifier@7.29.7':
-    resolution: {integrity: sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg==}
+  '@babel/helper-validator-identifier@7.29.17':
+    resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
     engines: {node: '>=6.9.0'}
 
   '@bufbuild/protobuf@2.17.0':
@@ -199,16 +199,16 @@ packages:
     resolution: {integrity: sha512-jp8pQhBik4fFOYHUX+VAdn4yaXzYft+NkWQtXwuGQBZ7sHiTpmWcitYmwOjCAQfWDZFIsLFRlhKpNgAmsyCBvg==}
     engines: {node: '>=24'}
 
-  '@markuplint/config-presets@5.7.0':
-    resolution: {integrity: sha512-p7SUAtd4PT7J2z5YlRaAJ4nrOo2ewp2Egmx6+qm7IYoV2etA5WCesyUxkaWiqU70X3hBgRrt4Tkze1AZXp++JQ==}
+  '@markuplint/config-presets@5.8.0':
+    resolution: {integrity: sha512-T1CraPnZ0dTcZFtkBED2Xz860L1vJ+7yg/7pZ1r/HiBBZr4nYGyAWG5qMcaF7NXSE2nisi2S8oX5G6cjf4KCZA==}
     engines: {node: '>=24'}
 
-  '@markuplint/erb-parser@5.7.0':
-    resolution: {integrity: sha512-4q2BLyLnuI1j7/Ei13H4esXjXrS1YJv44VvinE1KsKZ6ILLrT/MdSYrQKWoErryHZT6vdC3pUdTT9+w6zesbHQ==}
+  '@markuplint/erb-parser@5.8.0':
+    resolution: {integrity: sha512-nPcJFACZnOF7uC5Pt0z7wPlSAjmP7Q4s/91rjAx2QCuV99+K5uERd2LDzEjFdb4Y6SrF+l9kPvDu1Dyr89ux4A==}
     engines: {node: '>=24'}
 
-  '@markuplint/file-resolver@5.7.0':
-    resolution: {integrity: sha512-lM1unreCpuHpVhPJi4Ud74mRwrFSljY9EVmTYNoaCFsK+OqnypPDwzp97Y/kM3kJkzRMDjNyv8esmZjPAh353w==}
+  '@markuplint/file-resolver@5.8.0':
+    resolution: {integrity: sha512-FU/rUhv8MuyjQsQpkpNgWMaPqAYiss1QIPHKNGeSZZd90WeUWVHizp5kqFnyhtR1suPM8ugh8x0RYxTykeN6mw==}
     engines: {node: '>=24'}
     peerDependencies:
       '@markuplint/pretenders': ^5.4.0
@@ -216,44 +216,44 @@ packages:
       '@markuplint/pretenders':
         optional: true
 
-  '@markuplint/html-parser@5.7.0':
-    resolution: {integrity: sha512-SY+fM6ytjVEQy3K1tCOpKMyrNmvBIZ9sSXgZK2jHDOvP8tgSKLdz7NOLD6QPEyGO7wwQD3y9BDybPAclbjDpTA==}
+  '@markuplint/html-parser@5.8.0':
+    resolution: {integrity: sha512-xvTtUko1GJiN8WEuNBuK8u1Yi3nuQlwVrLSesf0bDvqFYAurLkySCw7gjv8w8pbE0UmFB4yZFBe+FxNMnbfiVA==}
     engines: {node: '>=24'}
 
-  '@markuplint/html-spec@5.7.0':
-    resolution: {integrity: sha512-qPJHKNx9HUMLTExPxc2Kgfjr14aKCiFZAPC1jlDbxkptiO00tIxyijK6t3nVA0Xb6e5ZZGgGxtLgOCwLI7J2EQ==}
+  '@markuplint/html-spec@5.8.0':
+    resolution: {integrity: sha512-bwzOQ2uN1Pi8GiV7/1B2CW3EwgDGnbIkypv/NTmjAC62lgg/jY/iq6K/lUh6jnn+aQWhYNtFyLqqkLJ13LCgnw==}
     engines: {node: '>=24'}
 
-  '@markuplint/i18n@5.7.0':
-    resolution: {integrity: sha512-syqyit42OqqHAyi9un4KAxTVsAvyRy8rXzODvHd9m9mQPINiDZ1PrpcaNbhCfDbUK60MuH6wAwZGIWyijNSpyw==}
+  '@markuplint/i18n@5.8.0':
+    resolution: {integrity: sha512-hMdnt4or+zoqh8c+4lKcDDeA5DfcNlkYJoGEpqh4LB/Xs2V5ERgAOwBtK0SiZBvlVTlWYGZT1pHH2gh/3SBPwQ==}
     engines: {node: '>=24'}
 
   '@markuplint/ml-ast@5.7.0':
     resolution: {integrity: sha512-Do7qfwUURBICZ6NcD3BDdV5HdMNHt16ZJYy3suarby/Us6K/6MSxLlhmIEAIkzOl4G5Xi5fvSNPx41Z3bavZqA==}
     engines: {node: '>=24'}
 
-  '@markuplint/ml-config@5.7.0':
-    resolution: {integrity: sha512-6EPSoKNjmTpgCjCx5yP3PgFpFOe4e1PEasLtTP0oZ1+mc2k/rnDsZfoXHtsRSiZ2GfRDf4ihZBiykKWZvtFfYg==}
+  '@markuplint/ml-config@5.8.0':
+    resolution: {integrity: sha512-4BrFf0uC0/iKMvoF5YVP57EjNPAWhQfo+3elPW7zTiXBnRG3fJhs/vqYeM8NC3CTy8AR0byvLsmkUXLRknemuQ==}
     engines: {node: '>=24'}
 
-  '@markuplint/ml-core@5.7.0':
-    resolution: {integrity: sha512-eRw7aQFOXbsXYYjVt796NqWRRjQ8FvX+ajyZViBMGDct2la45EVhXiTO7WtLm2Z8WwNZiF9BknqcQrCV/ebIRA==}
+  '@markuplint/ml-core@5.8.0':
+    resolution: {integrity: sha512-qIOTNKym/fEQRgbXYIKvkqCiZlwYxdnj6+lYJybUXjgvQ4V+ZA5HLn7skVvwDC/KnuwsFnch0BnEeGsSSyur2w==}
     engines: {node: '>=24'}
 
-  '@markuplint/ml-spec@5.7.0':
-    resolution: {integrity: sha512-2WHSZ7Eko49oYK1OPSCTOITf3NLRs723LZWnRLd5LpZS2a2fbKusXi9enDRX8O4ZF5EDLYs/kfKUFv/XgdIwlw==}
+  '@markuplint/ml-spec@5.8.0':
+    resolution: {integrity: sha512-NiN8j2f5b0SBTHcJXau5XTmO+74cgsT84gRdw9P7ZjXsqEBB/KfY3GFSBCspWcWR2fSe0zOTDji3L02g71zv5w==}
     engines: {node: '>=24'}
 
-  '@markuplint/parser-utils@5.7.0':
-    resolution: {integrity: sha512-Ct5xG17deEtmqYZTiKmCeANGEpSJS3Aft9oQnTOt9P9QCbVyTYNfStJ9VMsCx7jrO5t5pb3UTzbhlsbiFHcEUg==}
+  '@markuplint/parser-utils@5.8.0':
+    resolution: {integrity: sha512-SmAalOIguZHd4L/njICLOp4lnEgB0L5Z425g8VjAmlrv/RDI9AvYjZEwJjCXw+DE4FUsooez1Ab6+U+x+Ghlbg==}
     engines: {node: '>=24'}
 
-  '@markuplint/rules@5.7.0':
-    resolution: {integrity: sha512-GJ5g8vpAZA3cv3z5gOSkHUPoZABwdZxsYlIHXOQp8FtLeLyPjRxPHe9K6HuVtlt5uWfbQnbfVQySq/vu0BPHiA==}
+  '@markuplint/rules@5.8.0':
+    resolution: {integrity: sha512-4LeCA7sL16EiOOALoV8M0QXlBIOxggjZyMoTLP4B54pjKL4tHVt0wLlbJEGFnYVLS5fwv+BH2SH8JtTf9ATDIg==}
     engines: {node: '>=24'}
 
-  '@markuplint/selector@5.7.0':
-    resolution: {integrity: sha512-mKakAGmZz7qCy4sJfzxyZRuwkZQDDRJMlg6iYbxwETcFRt7NGLfMX4ES06Ad5/zkBRbM35ww0VO7aHcHZIIHNA==}
+  '@markuplint/selector@5.8.0':
+    resolution: {integrity: sha512-dGLffJmbpfZaMtIGxswmex2TokYR9GfGbbszQodaM9t+lIn+G0KwCvUpTNM3FSpOAcWJCLGbWtJ62d0MsVqI8w==}
     engines: {node: '>=24'}
 
   '@markuplint/shared@5.7.0':
@@ -1000,8 +1000,8 @@ packages:
   eastasianwidth@0.3.0:
     resolution: {integrity: sha512-JqasYqGO32J2c91uYKdhu1vNmXGADaLB7OOgjAhjMvpjdvGb0tsYcuwn381MwqCg4YBQDtByQcNlFYuv2kmOug==}
 
-  electron-to-chromium@1.5.496:
-    resolution: {integrity: sha512-4sf4mO47X5zvV2sdcuxiI2JCk7isjijaim3YGhl3bleY+fOf7dvua8Ucg889v3htWk8bP3T2+eYVxx9bUGTvPQ==}
+  electron-to-chromium@1.5.497:
+    resolution: {integrity: sha512-6AOdatCqk0KqRbYrO2+ZfyE6I4ukT07lGc0uXBPapvIg4vZ00hg+8kdO19nL7PVfS2pQBTb9yzdt1efkz02vvw==}
 
   enhanced-resolve@5.27.1:
     resolution: {integrity: sha512-QnT3ioXm47iCbUZ4yz+I04XStINU9hslvd0XuifFqp9VjkEP3tOAhmhfbRCn4W5uFlpP76XqzFh4eQ8wRGRWMQ==}
@@ -1116,8 +1116,8 @@ packages:
   flat-cache@6.1.23:
     resolution: {integrity: sha512-f++BY9pTk+983xK1FLzlLpmM0i0z+jHmx3QESGkURMXujQZz1k5wzwX6hjnQ8goaD0B+sYnDK1yZ6MTyZfUaqA==}
 
-  flatted@3.5.0:
-    resolution: {integrity: sha512-H1rcmGe7Uf0PeYcuqKoc+/0+b1QX5QEya1kPyJhx4JnZcQateq0R0MGBi6aHSPuptJ/EtnnP94/saw0M3pOJTw==}
+  flatted@3.5.1:
+    resolution: {integrity: sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==}
 
   from@0.1.7:
     resolution: {integrity: sha512-twe20eF1OxVxp/ML/kq2p1uc6KvFK/+vs8WjEbeKmV2He22MKm7YF2ANIt+EOqhJ5L3K/SuuPhk0hWQDjOM23g==}
@@ -1352,8 +1352,8 @@ packages:
     resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
     engines: {node: 20 || >=22}
 
-  lucide-static@1.85.0:
-    resolution: {integrity: sha512-xDHdPDFEPWlgdMyA0molkUwcqZQMo5mTO0TTAMa1gymr3VeGs7LMZjwrsIDwP4yUAqYuImaOyN0t1Ek54+HusQ==}
+  lucide-static@1.86.0:
+    resolution: {integrity: sha512-JYsgWSH7cMVc55/EsKp3RmWBU1zPjnAqWDGnBsNbxD2KlZYb1AwbIuYQSxe3Aqy0R8bYSJlZSXkezKWySE6nVQ==}
 
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
@@ -1361,8 +1361,8 @@ packages:
   map-stream@0.1.0:
     resolution: {integrity: sha512-CkYQrPYZfWnu/DAmVCpTSX/xHpKZ80eKh2lAkyA6AJTef6bW+6JpbQZN5rofum7da+SyN1bi5ctTm+lTfcCW3g==}
 
-  markuplint@5.7.0:
-    resolution: {integrity: sha512-fFboT9eRbnO4eCYCfuPmO0U1RwWMkStl0p+hhGx+O4YaCdT63RewpSTrSFhWpq9yAy5+Uv8Eww4BRi7HBnRkfg==}
+  markuplint@5.8.0:
+    resolution: {integrity: sha512-kKqmYvliYLqMbfjE5cL81bc87hXNg8G3zuWGz1ZW7nDgweLiTMu2T5oLJSDnfaCJpPMgrhbMaZgMibCWu2mFPA==}
     engines: {node: '>=24'}
     hasBin: true
     peerDependencies:
@@ -1428,8 +1428,8 @@ packages:
   node-cleanup@2.1.2:
     resolution: {integrity: sha512-qN8v/s2PAJwGUtr1/hYTpNKlD6Y9rc4p8KSmJXyGdYGZsDGKXrGThikLFP9OCHFeLeEpQzPwiAtdIvBLqm//Hw==}
 
-  node-releases@2.0.66:
-    resolution: {integrity: sha512-uSMWN9/XtWzxaE0d9ZNHe00Hda6028AXH3WRjTsK71neiPCSeL5nGSD9MXTQX/6Qx0k7Op1AyyinmIUw9fBzrg==}
+  node-releases@2.0.67:
+    resolution: {integrity: sha512-qgSZT38oj+YV4qyFmdPQEGRFQRP1l8a0wccOECrcrdGl9KldZlCXrEz7uOviThiOWR1KyqiQYeLrf7M9xRi1bg==}
     engines: {node: '>=18'}
 
   optionator@0.9.4:
@@ -1813,8 +1813,8 @@ packages:
   varint@6.0.0:
     resolution: {integrity: sha512-cXEIW6cfr15lFv563k4GuVuW/fiwjknytD37jIOLSdSWuOI6WnO/oKwmP2FQTU2l01LP8/M5TSAJpzUaGe3uWg==}
 
-  vite@8.4.0:
-    resolution: {integrity: sha512-X2nUJg+9cutlz3hzqyO6p+WTwk9H257DjwAEf9EQYUFrQbDItmetadi9gYmb+l7VDy4r3VXLUnmLTwuPmzejDw==}
+  vite@8.4.1:
+    resolution: {integrity: sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1879,13 +1879,13 @@ packages:
 
 snapshots:
 
-  '@babel/code-frame@7.29.7':
+  '@babel/code-frame@7.29.17':
     dependencies:
-      '@babel/helper-validator-identifier': 7.29.7
+      '@babel/helper-validator-identifier': 7.29.17
       js-tokens: 4.0.0
       picocolors: 1.1.1
 
-  '@babel/helper-validator-identifier@7.29.7': {}
+  '@babel/helper-validator-identifier@7.29.17': {}
 
   '@bufbuild/protobuf@2.17.0': {}
 
@@ -1998,23 +1998,23 @@ snapshots:
       picocolors: 1.1.1
       strip-ansi: 7.2.0
 
-  '@markuplint/config-presets@5.7.0': {}
+  '@markuplint/config-presets@5.8.0': {}
 
-  '@markuplint/erb-parser@5.7.0(supports-color@8.1.1)':
+  '@markuplint/erb-parser@5.8.0(supports-color@8.1.1)':
     dependencies:
-      '@markuplint/html-parser': 5.7.0(supports-color@8.1.1)
+      '@markuplint/html-parser': 5.8.0(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/file-resolver@5.7.0(supports-color@8.1.1)':
+  '@markuplint/file-resolver@5.8.0(supports-color@8.1.1)':
     dependencies:
-      '@markuplint/html-parser': 5.7.0(supports-color@8.1.1)
+      '@markuplint/html-parser': 5.8.0(supports-color@8.1.1)
       '@markuplint/ml-ast': 5.7.0
-      '@markuplint/ml-config': 5.7.0(supports-color@8.1.1)
-      '@markuplint/ml-core': 5.7.0(supports-color@8.1.1)
-      '@markuplint/ml-spec': 5.7.0(supports-color@8.1.1)
-      '@markuplint/parser-utils': 5.7.0(supports-color@8.1.1)
-      '@markuplint/selector': 5.7.0(supports-color@8.1.1)
+      '@markuplint/ml-config': 5.8.0(supports-color@8.1.1)
+      '@markuplint/ml-core': 5.8.0(supports-color@8.1.1)
+      '@markuplint/ml-spec': 5.8.0(supports-color@8.1.1)
+      '@markuplint/parser-utils': 5.8.0(supports-color@8.1.1)
+      '@markuplint/selector': 5.8.0(supports-color@8.1.1)
       '@markuplint/shared': 5.7.0
       cosmiconfig: 10.0.1
       debug: 4.4.3(supports-color@8.1.1)
@@ -2026,30 +2026,30 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/html-parser@5.7.0(supports-color@8.1.1)':
+  '@markuplint/html-parser@5.8.0(supports-color@8.1.1)':
     dependencies:
       '@markuplint/ml-ast': 5.7.0
-      '@markuplint/parser-utils': 5.7.0(supports-color@8.1.1)
+      '@markuplint/parser-utils': 5.8.0(supports-color@8.1.1)
       parse5: 8.1.1
       type-fest: 6.0.3
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/html-spec@5.7.0(supports-color@8.1.1)':
+  '@markuplint/html-spec@5.8.0(supports-color@8.1.1)':
     dependencies:
-      '@markuplint/ml-spec': 5.7.0(supports-color@8.1.1)
+      '@markuplint/ml-spec': 5.8.0(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/i18n@5.7.0': {}
+  '@markuplint/i18n@5.8.0': {}
 
   '@markuplint/ml-ast@5.7.0': {}
 
-  '@markuplint/ml-config@5.7.0(supports-color@8.1.1)':
+  '@markuplint/ml-config@5.8.0(supports-color@8.1.1)':
     dependencies:
       '@markuplint/ml-ast': 5.7.0
-      '@markuplint/ml-spec': 5.7.0(supports-color@8.1.1)
-      '@markuplint/selector': 5.7.0(supports-color@8.1.1)
+      '@markuplint/ml-spec': 5.8.0(supports-color@8.1.1)
+      '@markuplint/selector': 5.8.0(supports-color@8.1.1)
       '@markuplint/shared': 5.7.0
       '@types/mustache': 4.2.6
       is-plain-object: 5.1.0
@@ -2058,17 +2058,17 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/ml-core@5.7.0(supports-color@8.1.1)':
+  '@markuplint/ml-core@5.8.0(supports-color@8.1.1)':
     dependencies:
-      '@markuplint/config-presets': 5.7.0
-      '@markuplint/html-parser': 5.7.0(supports-color@8.1.1)
-      '@markuplint/html-spec': 5.7.0(supports-color@8.1.1)
-      '@markuplint/i18n': 5.7.0
+      '@markuplint/config-presets': 5.8.0
+      '@markuplint/html-parser': 5.8.0(supports-color@8.1.1)
+      '@markuplint/html-spec': 5.8.0(supports-color@8.1.1)
+      '@markuplint/i18n': 5.8.0
       '@markuplint/ml-ast': 5.7.0
-      '@markuplint/ml-config': 5.7.0(supports-color@8.1.1)
-      '@markuplint/ml-spec': 5.7.0(supports-color@8.1.1)
-      '@markuplint/parser-utils': 5.7.0(supports-color@8.1.1)
-      '@markuplint/selector': 5.7.0(supports-color@8.1.1)
+      '@markuplint/ml-config': 5.8.0(supports-color@8.1.1)
+      '@markuplint/ml-spec': 5.8.0(supports-color@8.1.1)
+      '@markuplint/parser-utils': 5.8.0(supports-color@8.1.1)
+      '@markuplint/selector': 5.8.0(supports-color@8.1.1)
       '@markuplint/shared': 5.7.0
       '@types/debug': 4.1.13
       debug: 4.4.3(supports-color@8.1.1)
@@ -2077,7 +2077,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/ml-spec@5.7.0(supports-color@8.1.1)':
+  '@markuplint/ml-spec@5.8.0(supports-color@8.1.1)':
     dependencies:
       '@markuplint/ml-ast': 5.7.0
       '@markuplint/shared': 5.7.0
@@ -2087,10 +2087,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/parser-utils@5.7.0(supports-color@8.1.1)':
+  '@markuplint/parser-utils@5.8.0(supports-color@8.1.1)':
     dependencies:
       '@markuplint/ml-ast': 5.7.0
-      '@markuplint/ml-spec': 5.7.0(supports-color@8.1.1)
+      '@markuplint/ml-spec': 5.8.0(supports-color@8.1.1)
       '@markuplint/shared': 5.7.0
       '@markuplint/types': 5.7.0(supports-color@8.1.1)
       debug: 4.4.3(supports-color@8.1.1)
@@ -2099,13 +2099,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/rules@5.7.0(supports-color@8.1.1)':
+  '@markuplint/rules@5.8.0(supports-color@8.1.1)':
     dependencies:
-      '@markuplint/html-spec': 5.7.0(supports-color@8.1.1)
-      '@markuplint/ml-config': 5.7.0(supports-color@8.1.1)
-      '@markuplint/ml-core': 5.7.0(supports-color@8.1.1)
-      '@markuplint/ml-spec': 5.7.0(supports-color@8.1.1)
-      '@markuplint/selector': 5.7.0(supports-color@8.1.1)
+      '@markuplint/html-spec': 5.8.0(supports-color@8.1.1)
+      '@markuplint/ml-config': 5.8.0(supports-color@8.1.1)
+      '@markuplint/ml-core': 5.8.0(supports-color@8.1.1)
+      '@markuplint/ml-spec': 5.8.0(supports-color@8.1.1)
+      '@markuplint/selector': 5.8.0(supports-color@8.1.1)
       '@markuplint/shared': 5.7.0
       '@markuplint/types': 5.7.0(supports-color@8.1.1)
       '@mdn/browser-compat-data': 8.1.11
@@ -2119,9 +2119,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/selector@5.7.0(supports-color@8.1.1)':
+  '@markuplint/selector@5.8.0(supports-color@8.1.1)':
     dependencies:
-      '@markuplint/ml-spec': 5.7.0(supports-color@8.1.1)
+      '@markuplint/ml-spec': 5.8.0(supports-color@8.1.1)
       '@markuplint/shared': 5.7.0
       '@types/debug': 4.1.13
       debug: 4.4.3(supports-color@8.1.1)
@@ -2439,12 +2439,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.0(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.1(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.0(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)
+      vite: 8.4.1(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)
 
   '@types/css-tree@3.2.0': {}
 
@@ -2604,8 +2604,8 @@ snapshots:
     dependencies:
       baseline-browser-mapping: 2.11.41
       caniuse-lite: 1.0.30001829
-      electron-to-chromium: 1.5.496
-      node-releases: 2.0.66
+      electron-to-chromium: 1.5.497
+      node-releases: 2.0.67
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
   cacheable@2.5.0:
@@ -2667,7 +2667,7 @@ snapshots:
 
   eastasianwidth@0.3.0: {}
 
-  electron-to-chromium@1.5.496: {}
+  electron-to-chromium@1.5.497: {}
 
   enhanced-resolve@5.27.1:
     dependencies:
@@ -2798,10 +2798,10 @@ snapshots:
   flat-cache@6.1.23:
     dependencies:
       cacheable: 2.5.0
-      flatted: 3.5.0
+      flatted: 3.5.1
       hookified: 1.15.1
 
-  flatted@3.5.0: {}
+  flatted@3.5.1: {}
 
   from@0.1.7: {}
 
@@ -2983,7 +2983,7 @@ snapshots:
 
   lru-cache@11.5.4: {}
 
-  lucide-static@1.85.0: {}
+  lucide-static@1.86.0: {}
 
   magic-string@1.4.5:
     dependencies:
@@ -2991,18 +2991,18 @@ snapshots:
 
   map-stream@0.1.0: {}
 
-  markuplint@5.7.0(supports-color@8.1.1):
+  markuplint@5.8.0(supports-color@8.1.1):
     dependencies:
       '@markuplint/cli-utils': 5.3.0
-      '@markuplint/file-resolver': 5.7.0(supports-color@8.1.1)
-      '@markuplint/html-parser': 5.7.0(supports-color@8.1.1)
-      '@markuplint/html-spec': 5.7.0(supports-color@8.1.1)
-      '@markuplint/i18n': 5.7.0
+      '@markuplint/file-resolver': 5.8.0(supports-color@8.1.1)
+      '@markuplint/html-parser': 5.8.0(supports-color@8.1.1)
+      '@markuplint/html-spec': 5.8.0(supports-color@8.1.1)
+      '@markuplint/i18n': 5.8.0
       '@markuplint/ml-ast': 5.7.0
-      '@markuplint/ml-config': 5.7.0(supports-color@8.1.1)
-      '@markuplint/ml-core': 5.7.0(supports-color@8.1.1)
-      '@markuplint/ml-spec': 5.7.0(supports-color@8.1.1)
-      '@markuplint/rules': 5.7.0(supports-color@8.1.1)
+      '@markuplint/ml-config': 5.8.0(supports-color@8.1.1)
+      '@markuplint/ml-core': 5.8.0(supports-color@8.1.1)
+      '@markuplint/ml-spec': 5.8.0(supports-color@8.1.1)
+      '@markuplint/rules': 5.8.0(supports-color@8.1.1)
       '@markuplint/shared': 5.7.0
       '@types/debug': 4.1.13
       chokidar: 6.0.0
@@ -3042,7 +3042,7 @@ snapshots:
 
   node-cleanup@2.1.2: {}
 
-  node-releases@2.0.66: {}
+  node-releases@2.0.67: {}
 
   optionator@0.9.4:
     dependencies:
@@ -3111,7 +3111,7 @@ snapshots:
 
   parse-json@8.3.0:
     dependencies:
-      '@babel/code-frame': 7.29.7
+      '@babel/code-frame': 7.29.17
       index-to-position: 1.2.0
       type-fest: 4.41.0
 
@@ -3160,10 +3160,10 @@ snapshots:
     dependencies:
       hookified: 2.2.0
 
-  rails-vite-plugin@0.4.0(vite@8.4.0(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)):
+  rails-vite-plugin@0.4.0(vite@8.4.1(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)):
     dependencies:
       picomatch: 4.0.7
-      vite: 8.4.0(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)
+      vite: 8.4.1(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)
 
   readdirp@5.1.1: {}
 
@@ -3405,7 +3405,7 @@ snapshots:
 
   varint@6.0.0: {}
 
-  vite@8.4.0(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2):
+  vite@8.4.1(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
