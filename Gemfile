@@ -51,7 +51,7 @@ gem "shrine", "~> 3.11.1"
 gem "imgproxy", "~> 3.0.0", require: false
 
 # i18n
-gem "rails-i18n", "~> 8.1.1"
+gem "rails-i18n", "~> 8.1.2"
 
 # error page handling
 gem "rambulance", "~> 3.3.0"
@@ -68,7 +68,7 @@ gem "googleauth", "~> 1.17.9"
 gem "config", "~> 5.6.1"
 
 # paging
-gem "pagy", "~> 43.8.8"
+gem "pagy", "~> 43.8.9"
 
 # tags
 gem "no_fly_list", "0.8.0"
@@ -143,5 +143,5 @@ group :test do
   # Use to generate OpenAPI specs from RSpec request specs
   gem "rspec-openapi", "~> 0.37.1"
   gem "skooma", "~> 0.4.0"
-  gem "test-prof", "~> 1.6.4"
+  gem "test-prof", "~> 1.7.0"
 end
