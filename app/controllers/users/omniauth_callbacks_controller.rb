@@ -3,7 +3,7 @@
 # users / Omniauth Callbacks Controller
 class Users::OmniauthCallbacksController < Devise::OmniauthCallbacksController
   include ActionController::Cookies
-  include TimeZone::Detect
+  include TimeZone::Request::Detect
   include Account::Renderable
 
   # You should configure your model like this:
