@@ -11,7 +11,7 @@ gem "propshaft", "~> 1.3.2"
 # Use mysql as the database for Active Record
 # gem 'mysql2', '~> 0.5.6'
 # Use postgresql as the database for Active Record
-gem "pg", "~> 1.7.0"
+gem "pg", "~> 1.7.1"
 
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", "~> 8.1.4"
@@ -43,9 +43,9 @@ gem "view_component", "~> 4.25.0"
 # Shrine
 gem "aws-sdk-s3", "~> 1.247.0"
 gem "ruby-vips", "~> 2.3.0"
-gem "image_processing", "~> 2.3.0"
+gem "image_processing", "~> 2.3.1"
 gem "marcel", "~> 1.2.1"
-gem "shrine", "~> 3.12.0"
+gem "shrine", "~> 3.12.1"
 
 # image (processing) proxy
 gem "imgproxy", "~> 3.0.0", require: false
