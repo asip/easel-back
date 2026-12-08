@@ -14,7 +14,7 @@ gem "propshaft", "~> 1.3.2"
 gem "pg", "~> 1.7.1"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 8.1.4"
+gem "puma", "~> 8.2.0"
 
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
 gem "turbo-rails", "~> 2.0.23"
