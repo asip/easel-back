@@ -1,0 +1,40 @@
+{
+  "ja": {
+    "activerecord": {
+      "models": {
+        "user": "ユーザー",
+        "frame": "フレーム",
+        "admin": "管理者"
+      },
+      "attributes": {
+        "user": {
+          "name": "ユーザー名",
+          "image": "アイコン",
+          "email": "Eメール",
+          "password": "パスワード",
+          "password_confirmation": "パスワード(確認)"
+        },
+        "admin": {
+          "email": "Eメール",
+          "password": "パスワード",
+          "password_confirmation": "パスワード(確認)",
+          "time_zone": "タイムゾーン"
+        },
+        "frame": {
+          "id": "ID",
+          "name": "名前",
+          "file": "ファイル",
+          "tag_list": "タグ",
+          "creator_name": "撮影者/作者",
+          "shooted_at": "撮影日時",
+          "comment": "コメント",
+          "private": "プライベート"
+        },
+        "comment": {
+          "id": "ID",
+          "body": "コメント"
+        }
+      }
+    }
+  }
+}
