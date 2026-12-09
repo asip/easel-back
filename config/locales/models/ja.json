@@ -12,13 +12,13 @@
           "image": "アイコン",
           "email": "Eメール",
           "password": "パスワード",
-          "password_confirmation": "パスワード(確認)"
+          "password_confirmation": "パスワード(確認)",
+          "time_zone": "タイムゾーン"
         },
         "admin": {
           "email": "Eメール",
           "password": "パスワード",
-          "password_confirmation": "パスワード(確認)",
-          "time_zone": "タイムゾーン"
+          "password_confirmation": "パスワード(確認)"
         },
         "frame": {
           "id": "ID",
