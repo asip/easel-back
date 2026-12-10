@@ -98,10 +98,10 @@ paths:
                           type: string
                         private:
                           type: boolean
+                        user_image_url:
+                          type: string
                         tag_list:
-                          type:
-                            - array
-                            - 'null'
+                          type: array
                           items:
                             type: string
                         file_url:
@@ -119,6 +119,7 @@ paths:
                         - name
                         - creator_name
                         - private
+                        - user_image_url
                         - tag_list
                         - file_url
                         - file_two_url
@@ -148,6 +149,16 @@ paths:
                 required:
                   - frames
                   - meta
+        '500':
+          description: success (成功)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties: {}
+                required:
+                  - title
+                  - detail
       parameters:
         - name: page
           in: query
@@ -429,10 +440,10 @@ paths:
                           type: string
                         private:
                           type: boolean
+                        user_image_url:
+                          type: string
                         tag_list:
-                          type:
-                            - array
-                            - 'null'
+                          type: array
                           items:
                             type: string
                         file_url:
@@ -450,6 +461,7 @@ paths:
                         - name
                         - creator_name
                         - private
+                        - user_image_url
                         - tag_list
                         - file_url
                         - file_two_url
@@ -582,6 +594,8 @@ paths:
                     type: string
                   private:
                     type: boolean
+                  user_image_url:
+                    type: string
                   tag_list:
                     type: array
                     items:
@@ -658,6 +672,16 @@ paths:
                           type: string
                 required:
                   - errors
+        '500':
+          description: success (成功)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties: {}
+                required:
+                  - title
+                  - detail
   '/api/v1/frames/authenticated':
     get:
       summary: authenticated_index
@@ -688,6 +712,8 @@ paths:
                           type: string
                         private:
                           type: boolean
+                        user_image_url:
+                          type: string
                         tag_list:
                           type: array
                           items:
@@ -707,6 +733,7 @@ paths:
                         - name
                         - creator_name
                         - private
+                        - user_image_url
                         - tag_list
                         - file_url
                         - file_two_url
@@ -772,6 +799,16 @@ paths:
                           type: string
                 required:
                   - errors
+        '500':
+          description: success (成功)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties: {}
+                required:
+                  - title
+                  - detail
       parameters:
         - name: page
           in: query
@@ -814,6 +851,8 @@ paths:
                     type: string
                   private:
                     type: boolean
+                  user_image_url:
+                    type: string
                   tag_list:
                     type: array
                     items: {}
@@ -868,6 +907,16 @@ paths:
                     type: string
                 required:
                   - title
+        '500':
+          description: success (成功)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties: {}
+                required:
+                  - title
+                  - detail
   '/api/v1/frames/{frame_id}/comments':
     get:
       summary: comments
@@ -1180,12 +1229,11 @@ paths:
                     type: string
                   private:
                     type: boolean
+                  user_image_url:
+                    type: string
                   tag_list:
-                    type:
-                      - array
-                      - 'null'
-                    items:
-                      type: string
+                    type: array
+                    items: {}
                   file_url:
                     type: 'null'
                   file_two_url:
@@ -1237,6 +1285,16 @@ paths:
                     type: string
                 required:
                   - title
+        '500':
+          description: success (成功)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties: {}
+                required:
+                  - title
+                  - detail
     get:
       summary: show
       tags:
@@ -1267,12 +1325,11 @@ paths:
                     type: string
                   private:
                     type: boolean
+                  user_image_url:
+                    type: string
                   tag_list:
-                    type:
-                      - array
-                      - 'null'
-                    items:
-                      type: string
+                    type: array
+                    items: {}
                   file_url:
                     type: 'null'
                   file_two_url:
@@ -1377,6 +1434,8 @@ paths:
                     type: string
                   private:
                     type: boolean
+                  user_image_url:
+                    type: string
                   tag_list:
                     type: array
                     items:
@@ -1469,6 +1528,16 @@ paths:
                           type: string
                 required:
                   - errors
+        '500':
+          description: success (成功)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties: {}
+                required:
+                  - title
+                  - detail
   '/api/v1/oauth/sessions':
     post:
       summary: callback
@@ -1855,6 +1924,8 @@ paths:
                           type: string
                         private:
                           type: boolean
+                        user_image_url:
+                          type: string
                         tag_list:
                           type: array
                           items:
@@ -1874,6 +1945,7 @@ paths:
                         - name
                         - creator_name
                         - private
+                        - user_image_url
                         - tag_list
                         - file_url
                         - file_two_url
