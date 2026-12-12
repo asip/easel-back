@@ -18,8 +18,8 @@ importers:
         specifier: ^8.0.23
         version: 8.0.23
       '@vue/reactivity':
-        specifier: ^3.6.0-rc.18
-        version: 3.6.0-rc.18
+        specifier: ^3.6.0-rc.19
+        version: 3.6.0-rc.19
       lucide-static:
         specifier: ^1.89.0
         version: 1.89.0
@@ -883,11 +883,11 @@ packages:
     resolution: {integrity: sha512-uuz/zMKujKQzgU4k5ehS/H85l1tWgRq6W4Lk2YsQqPeNwM4YuiP1ri/jlhow3UZvGOdbVuphzKLojMml5YTEJQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@vue/reactivity@3.6.0-rc.18':
-    resolution: {integrity: sha512-CI08AcdRwOyvRNmgeJs75T9fJaU09XFUMRGAnc7tQyYuCMuEwh/Kavv+ux2YA9Me2S85enLlbwYG4GZwz1OaGQ==}
+  '@vue/reactivity@3.6.0-rc.19':
+    resolution: {integrity: sha512-7aXyQ9TYYNrKjtu5eF39bZUfpWEtjElE5wTPV8MxkD8cJjI4/4pz1wboyxwJYRzuNYMfcmajzbfidnkwEc6t5g==}
 
-  '@vue/shared@3.6.0-rc.18':
-    resolution: {integrity: sha512-slz192kIIG89b/8C+DJ+aQQAq9Q9TJzbr69lZrx0mj00SYxjQ4fX0dSr20VonUdqfBGGruILizqpQ8IKBKJcgA==}
+  '@vue/shared@3.6.0-rc.19':
+    resolution: {integrity: sha512-7uhDyfR0QFYW7zssw353Pr65Wl1vWX0Bq5LjBa/UWQKxqolVoPutpwYuBUv4HJkPPGb96wa7AzDoEu+hc8G7Lg==}
 
   acorn-jsx@5.3.2:
     resolution: {integrity: sha512-rq9s+JNhf0IChjtDXxllJ7g41oZk5SlXtp0LHwyA5cejwn7vKmKp4pPri6YEePv2PU65sAsegbXtIinmDFDXgQ==}
@@ -2559,11 +2559,11 @@ snapshots:
       '@typescript-eslint/types': 8.75.0
       eslint-visitor-keys: 5.0.1
 
-  '@vue/reactivity@3.6.0-rc.18':
+  '@vue/reactivity@3.6.0-rc.19':
     dependencies:
-      '@vue/shared': 3.6.0-rc.18
+      '@vue/shared': 3.6.0-rc.19
 
-  '@vue/shared@3.6.0-rc.18': {}
+  '@vue/shared@3.6.0-rc.19': {}
 
   acorn-jsx@5.3.2(acorn@8.19.0):
     dependencies:
