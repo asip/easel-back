@@ -32,7 +32,7 @@ gem "stimulus-rails", "~> 1.3.4"
 gem "tzinfo-data", platforms: %i[windows jruby]
 
 # Reduces boot times through caching; required in config/boot.rb
-gem "bootsnap", "~> 1.26.2", require: false
+gem "bootsnap", "~> 1.27.0", require: false
 
 # vite integration
 gem "rails_vite", "~> 0.4.0"
