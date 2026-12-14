@@ -99,6 +99,8 @@ gem "cgi", "~> 0.5.2"
 
 gem "vesper-rails", "~> 0.5.0"
 
+gem "herb", "~> 0.11.3"
+
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
   gem "debug", "~> 1.11.2"
@@ -119,8 +121,6 @@ group :development do
   gem "rubocop-rails", "~> 2.38.0", require: false
   # Ruby style guide, linter, and formatter
   gem "rubocop-rails-omakase", "~> 1.1.0", require: false
-  # Shopify/erb-lint
-  gem "erb_lint", "~> 0.9.0", require: false
   gem "ruby-lsp", "~> 0.26.11", require: false
 
   gem "brakeman", "~> 8.1.1", require: false
