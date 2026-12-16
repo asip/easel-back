@@ -97,7 +97,7 @@ gem "mutex_m", "~> 0.3.0"
 
 gem "cgi", "~> 0.5.2"
 
-gem "vesper-rails", "~> 0.5.0"
+gem "vesper-rails", "~> 0.6.0"
 
 gem "herb", "~> 0.11.3"
 

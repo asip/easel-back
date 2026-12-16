@@ -898,15 +898,25 @@ paths:
             application/json:
               schema:
                 type: object
-                properties:
-                  title:
-                    type: string
-                  source:
-                    type: string
-                  detail:
-                    type: string
+                properties: {}
                 required:
                   - title
+            application/problem+json:
+              schema:
+                oneOf:
+                  - type: object
+                    properties:
+                      title:
+                        type: string
+                      detail:
+                        type: string
+                      source:
+                        type: string
+                    required:
+                      - title
+                      - detail
+                      - source
+                  - type: string
         '500':
           description: success (成功)
           content:
@@ -1038,16 +1048,26 @@ paths:
             application/json:
               schema:
                 type: object
-                properties:
-                  title:
-                    type: string
-                  source:
-                    type: string
-                  detail:
-                    type: string
+                properties: {}
                 required:
                   - title
                   - source
+            application/problem+json:
+              schema:
+                oneOf:
+                  - type: object
+                    properties:
+                      title:
+                        type: string
+                      detail:
+                        type: string
+                      source:
+                        type: string
+                    required:
+                      - title
+                      - detail
+                      - source
+                  - type: string
         '422':
           description: empty body (bodyが空の場合)
           content:
@@ -1091,16 +1111,26 @@ paths:
             application/json:
               schema:
                 type: object
-                properties:
-                  title:
-                    type: string
-                  source:
-                    type: string
-                  detail:
-                    type: string
+                properties: {}
                 required:
                   - title
                   - source
+            application/problem+json:
+              schema:
+                oneOf:
+                  - type: object
+                    properties:
+                      title:
+                        type: string
+                      detail:
+                        type: string
+                      source:
+                        type: string
+                    required:
+                      - title
+                      - detail
+                      - source
+                  - type: string
     put:
       summary: update
       tags:
@@ -1170,16 +1200,26 @@ paths:
             application/json:
               schema:
                 type: object
-                properties:
-                  title:
-                    type: string
-                  source:
-                    type: string
-                  detail:
-                    type: string
+                properties: {}
                 required:
                   - title
                   - source
+            application/problem+json:
+              schema:
+                oneOf:
+                  - type: object
+                    properties:
+                      title:
+                        type: string
+                      detail:
+                        type: string
+                      source:
+                        type: string
+                    required:
+                      - title
+                      - detail
+                      - source
+                  - type: string
         '422':
           description: empty body (bodyが空の場合)
           content:
@@ -1276,15 +1316,25 @@ paths:
             application/json:
               schema:
                 type: object
-                properties:
-                  title:
-                    type: string
-                  source:
-                    type: string
-                  detail:
-                    type: string
+                properties: {}
                 required:
                   - title
+            application/problem+json:
+              schema:
+                oneOf:
+                  - type: object
+                    properties:
+                      title:
+                        type: string
+                      detail:
+                        type: string
+                      source:
+                        type: string
+                    required:
+                      - title
+                      - detail
+                      - source
+                  - type: string
         '500':
           description: success (成功)
           content:
@@ -1482,16 +1532,26 @@ paths:
             application/json:
               schema:
                 type: object
-                properties:
-                  title:
-                    type: string
-                  source:
-                    type: string
-                  detail:
-                    type: string
+                properties: {}
                 required:
                   - title
                   - source
+            application/problem+json:
+              schema:
+                oneOf:
+                  - type: object
+                    properties:
+                      title:
+                        type: string
+                      detail:
+                        type: string
+                      source:
+                        type: string
+                    required:
+                      - title
+                      - detail
+                      - source
+                  - type: string
         '422':
           description: file mime type is different (fileのmime typeが異なる場合)
           content:
@@ -2035,10 +2095,22 @@ paths:
             application/json:
               schema:
                 type: object
-                properties:
-                  title:
-                    type: string
-                  detail:
-                    type: string
+                properties: {}
                 required:
                   - title
+            application/problem+json:
+              schema:
+                oneOf:
+                  - type: object
+                    properties:
+                      title:
+                        type: string
+                      detail:
+                        type: string
+                    required:
+                      - title
+                      - detail
+                  - type: string
+            text/html:
+              schema:
+                type: string
