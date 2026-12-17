@@ -35,13 +35,13 @@ gem "tzinfo-data", platforms: %i[windows jruby]
 gem "bootsnap", "~> 1.27.0", require: false
 
 # vite integration
-gem "rails_vite", "~> 0.4.0"
+gem "rails_vite", "~> 0.4.1"
 
 # view component
 gem "view_component", "~> 4.25.0"
 
 # Shrine
-gem "aws-sdk-s3", "~> 1.248.1"
+gem "aws-sdk-s3", "~> 1.248.2"
 gem "ruby-vips", "~> 2.3.0"
 gem "image_processing", "~> 2.3.1"
 gem "marcel", "~> 1.2.1"
@@ -103,7 +103,7 @@ gem "herb", "~> 0.11.3"
 
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
-  gem "debug", "~> 1.11.2"
+  gem "debug", "~> 1.12.0"
   gem "pg_query", "~> 18.1.0"
   gem "prosopite", "~> 2.6.0"
 end
