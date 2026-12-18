@@ -41,7 +41,7 @@ gem "rails_vite", "~> 0.4.1"
 gem "view_component", "~> 4.25.0"
 
 # Shrine
-gem "aws-sdk-s3", "~> 1.248.2"
+gem "aws-sdk-s3", "~> 1.249.0"
 gem "ruby-vips", "~> 2.3.0"
 gem "image_processing", "~> 2.3.1"
 gem "marcel", "~> 1.2.1"
@@ -62,7 +62,7 @@ gem "devise-jwt", "0.13.0"
 gem "devise-i18n", "1.16.1"
 gem "omniauth-google-oauth2", "1.2.3"
 
-gem "googleauth", "~> 1.17.11"
+gem "googleauth", "~> 1.18.0"
 
 # settings
 gem "config", "~> 5.6.1"
@@ -76,7 +76,7 @@ gem "no_fly_list", "0.8.0"
 # json
 gem "oj", "3.17.8"
 gem "alba", "4.0.3"
-gem "typelizer", "~>0.15.0 "
+gem "typelizer", "~>0.15.0"
 
 # Rack::Locale
 gem "rack-contrib", "2.5.0"
