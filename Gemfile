@@ -68,7 +68,7 @@ gem "googleauth", "~> 1.18.0"
 gem "config", "~> 5.6.1"
 
 # paging
-gem "pagy", "~> 43.8.9"
+gem "pagy", "~> 43.8.10"
 
 # tags
 gem "no_fly_list", "0.8.0"
@@ -143,5 +143,5 @@ group :test do
   # Use to generate OpenAPI specs from RSpec request specs
   gem "rspec-openapi", "~> 0.37.1"
   gem "skooma", "~> 0.4.0"
-  gem "test-prof", "~> 1.7.0"
+  gem "test-prof", "~> 1.7.1"
 end
