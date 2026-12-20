@@ -5,7 +5,6 @@
     "module": "es2022",
     "target": "es2022",
     "moduleResolution": "bundler",
-    "esModuleInterop": true,
     "strictFunctionTypes": false,
     "outDir": "./app/assets/builds",
     "paths": {
