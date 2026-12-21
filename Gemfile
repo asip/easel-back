@@ -68,7 +68,7 @@ gem "googleauth", "~> 1.18.0"
 gem "config", "~> 5.6.1"
 
 # paging
-gem "pagy", "~> 43.8.10"
+gem "pagy", "~> 43.8.11"
 
 # tags
 gem "no_fly_list", "0.8.0"
@@ -103,9 +103,9 @@ gem "herb", "~> 0.11.3"
 
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
-  gem "debug", "~> 1.13.0"
+  gem "debug", "~> 1.13.2"
   gem "pg_query", "~> 18.1.0"
-  gem "prosopite", "~> 2.6.0"
+  gem "prosopite", "~> 2.6.1"
 end
 
 group :development do
