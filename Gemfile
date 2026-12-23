@@ -14,7 +14,7 @@ gem "propshaft", "~> 1.3.2"
 gem "pg", "~> 1.7.1"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 8.2.0"
+gem "puma", "~> 8.2.1"
 
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
 gem "turbo-rails", "~> 2.0.23"
@@ -32,7 +32,7 @@ gem "stimulus-rails", "~> 1.3.4"
 gem "tzinfo-data", platforms: %i[windows jruby]
 
 # Reduces boot times through caching; required in config/boot.rb
-gem "bootsnap", "~> 1.27.0", require: false
+gem "bootsnap", "~> 1.27.1", require: false
 
 # vite integration
 gem "rails_vite", "~> 0.4.1"
@@ -65,7 +65,7 @@ gem "omniauth-google-oauth2", "1.2.3"
 gem "googleauth", "~> 1.18.0"
 
 # settings
-gem "config", "~> 5.6.1"
+gem "config", "~> 5.7.0"
 
 # paging
 gem "pagy", "~> 43.8.14"
