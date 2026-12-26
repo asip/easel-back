@@ -43,7 +43,7 @@ gem "view_component", "~> 4.25.0"
 # Shrine
 gem "aws-sdk-s3", "~> 1.250.0"
 gem "ruby-vips", "~> 2.3.0"
-gem "image_processing", "~> 2.3.2"
+gem "image_processing", "~> 2.3.3"
 gem "marcel", "~> 1.2.1"
 gem "shrine", "~> 3.12.1"
 
@@ -68,7 +68,7 @@ gem "googleauth", "~> 1.18.0"
 gem "config", "~> 5.7.0"
 
 # paging
-gem "pagy", "~> 43.8.16"
+gem "pagy", "~> 43.9.0"
 
 # tags
 gem "no_fly_list", "0.8.0"
