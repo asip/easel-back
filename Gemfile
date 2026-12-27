@@ -43,7 +43,7 @@ gem "view_component", "~> 4.25.0"
 # Shrine
 gem "aws-sdk-s3", "~> 1.250.0"
 gem "ruby-vips", "~> 2.3.0"
-gem "image_processing", "~> 2.3.3"
+gem "image_processing", "~> 2.3.4"
 gem "marcel", "~> 1.2.1"
 gem "shrine", "~> 3.12.1"
 
@@ -99,7 +99,7 @@ gem "cgi", "~> 0.5.2"
 
 gem "vesper-rails", "~> 0.6.0"
 
-gem "herb", "~> 0.11.3"
+gem "herb", "~> 0.12.0"
 
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
