@@ -57,6 +57,7 @@ Rails.application.routes.draw do
   scope "/api/v1" do
     namespace :account do
       resource :password, only: [ :update ]
+      resource :email, only: [ :update ]
     end
   end
 

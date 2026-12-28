@@ -340,7 +340,6 @@ describe 'Users', type: :request do
               params: {
                 user: {
                   name: 'test_user01',
-                  email: 'test@test.jp',
                   time_zone: 'Asia/Tokyo'
                 }
               },
@@ -357,7 +356,6 @@ describe 'Users', type: :request do
             params: {
               user: {
                 name: 'test_user01',
-                email: 'test@test.jp',
                 image: file_1024,
                 time_zone: 'Asia/Tokyo'
               }
@@ -375,7 +373,6 @@ describe 'Users', type: :request do
               params: {
                 user: {
                   name: '',
-                  email: 'test@test.jp',
                   time_zone: 'Asia/Tokyo'
                 }
               },
@@ -392,7 +389,6 @@ describe 'Users', type: :request do
               params: {
                 user: {
                   name: Faker::Alphanumeric.alpha(number: 41),
-                  email: 'test@test.jp',
                   time_zone: 'Asia/Tokyo'
                 }
               },
@@ -401,40 +397,6 @@ describe 'Users', type: :request do
           is_expected.to conform_schema(422)
           json_data = json
           expect(json_data[:errors][:name]).to be_present
-        end
-
-        it 'empty email (emailが空の場合)' do
-          headers.merge!(common_headers)
-          put endpoint,
-              params: {
-                user: {
-                  name: 'test',
-                  email: '',
-                  time_zone: 'Asia/Tokyo'
-                }
-              },
-              headers: headers
-          # expect(response.status).to eq(422)
-          is_expected.to conform_schema(422)
-          json_data = json
-          expect(json_data[:errors][:email]).to be_present
-        end
-
-        it 'invalid email' do
-          headers.merge!(common_headers)
-          put endpoint,
-              params: {
-                user: {
-                  name: 'test',
-                  email: 'invalidemail',
-                  time_zone: 'Asia/Tokyo'
-                }
-              },
-              headers: headers
-          # expect(response.status).to eq(422)
-          is_expected.to conform_schema(422)
-          json_data = json
-          expect(json_data[:errors][:email]).to be_present
         end
 
         it 'profile exceeds 160 characters (プロフィールが160文字を超える場合)' do
@@ -494,6 +456,104 @@ describe 'Users', type: :request do
     end
   end
 
+  describe 'PUT /api/v1/account/email' do
+    let_it_be(:endpoint) { '/api/v1/account/email' }
+    let!(:user) { create(:user, password: 'testtest') }
+    let(:file_1024) {
+      Rack::Test::UploadedFile.new(Rails.root.join('spec/fixtures/files/1024x1024.png'), 'image/png')
+    }
+    let(:file_over_capacity) {
+      Rack::Test::UploadedFile.new(Rails.root.join('spec/fixtures/files/over_capacity.jpg'), 'image/jpeg')
+    }
+    let(:file_different_mime_type) {
+      Rack::Test::UploadedFile.new(Rails.root.join('spec/fixtures/files/different_mime_type.txt'), 'text/plain')
+    }
+    let!(:headers) { authenticated_headers(request, user) }
+    let!(:common_headers) { { 'HTTP_ACCEPT_LANGUAGE': 'ja' } }
+
+    context 'update email (Eメール更新)' do
+      it 'success (成功)' do
+        headers.merge!(common_headers)
+        put endpoint,
+            params: {
+              user: {
+                current_password: "testtest",
+                email: 'test@test.jp'
+              }
+            },
+            headers: headers
+        # expect(response.status).to eq(200)
+        is_expected.to conform_schema(200)
+        # json_data = json
+      end
+
+      context 'failure (失敗)' do
+        it 'empty current password (現在のパスワードが空の場合)' do
+          headers.merge!(common_headers)
+          put endpoint,
+              params: {
+                user: {
+                  current_password: "",
+                  email: "test@test.jp"
+                }
+              },
+              headers: headers
+          # expect(response.status).to eq(422)
+          is_expected.to conform_schema(422)
+          json_data = json
+          expect(json_data[:errors][:current_password]).to be_present
+        end
+        it 'invalid current password (現在のパスワードが間違っている場合)' do
+          headers.merge!(common_headers)
+          put endpoint,
+              params: {
+                user: {
+                  current_password: "testtest_error",
+                  email: "test@test.jp"
+                }
+              },
+              headers: headers
+          # expect(response.status).to eq(422)
+          is_expected.to conform_schema(422)
+          json_data = json
+          expect(json_data[:errors][:current_password]).to be_present
+        end
+
+        it 'empty email (emailが空の場合)' do
+          headers.merge!(common_headers)
+          put endpoint,
+              params: {
+                user: {
+                  current_password: "testtest",
+                  email: ''
+                }
+              },
+              headers: headers
+          # expect(response.status).to eq(422)
+          is_expected.to conform_schema(422)
+          json_data = json
+          expect(json_data[:errors][:email]).to be_present
+        end
+
+        it 'invalid email' do
+          headers.merge!(common_headers)
+          put endpoint,
+              params: {
+                user: {
+                  current_password: 'testtest',
+                  email: 'invalidemail'
+                }
+              },
+              headers: headers
+          # expect(response.status).to eq(422)
+          is_expected.to conform_schema(422)
+          json_data = json
+          expect(json_data[:errors][:email]).to be_present
+        end
+      end
+    end
+  end
+
   describe 'PUT /api/v1/account/password' do
     let_it_be(:endpoint) { '/api/v1/account/password' }
     let!(:user) { create(:user, password: 'testtest') }
@@ -543,7 +603,7 @@ describe 'Users', type: :request do
           # expect(response.status).to eq(422)
           is_expected.to conform_schema(422)
           json_data = json
-          expect(json_data[:errors][:password]).to be_present
+          expect(json_data[:errors][:current_password]).to be_present
         end
         it 'invalid current password (現在のパスワードが間違っている場合)' do
           headers.merge!(common_headers)

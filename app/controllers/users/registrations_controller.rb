@@ -9,7 +9,8 @@ class Users::RegistrationsController < Devise::RegistrationsController
   before_action :configure_sign_up_params, only: [ :create ]
   before_action :configure_account_update_params, only: [ :update ]
 
-  FORM_PARAMS = [ :name, :email, :password, :password_confirmation, :image, :profile, :time_zone ]
+  SIGN_UP_PARAMS = [ :name, :email, :password, :password_confirmation, :image, :profile, :time_zone ]
+  ACCOUNT_UPDATE_PARAMS = [ :name, :password, :password_confirmation, :image, :profile, :time_zone ]
 
   # GET /resource/sign_up
   # def new
@@ -81,12 +82,12 @@ class Users::RegistrationsController < Devise::RegistrationsController
 
   # If you have extra params to permit, append them to the sanitizer.
   def configure_sign_up_params
-    devise_parameter_sanitizer.permit(:sign_up, keys: FORM_PARAMS)
+    devise_parameter_sanitizer.permit(:sign_up, keys: SIGN_UP_PARAMS)
   end
 
   # If you have extra params to permit, append them to the sanitizer.
   def configure_account_update_params
-    devise_parameter_sanitizer.permit(:account_update, keys: FORM_PARAMS)
+    devise_parameter_sanitizer.permit(:account_update, keys: ACCOUNT_UPDATE_PARAMS)
   end
 
   # The path used after sign up.

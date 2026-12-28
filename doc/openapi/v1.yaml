@@ -45,6 +45,85 @@ paths:
                   - email
                   - time_zone
                   - social_login
+  '/api/v1/account/email':
+    put:
+      summary: update
+      tags:
+        - Account::Email
+      responses:
+        '200':
+          description: success (成功)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: integer
+                  name:
+                    type: string
+                  profile:
+                    type: 'null'
+                  image_thumb_url:
+                    type: string
+                  image_one_url:
+                    type: string
+                  image_three_url:
+                    type: string
+                  email:
+                    type: string
+                  time_zone:
+                    type: string
+                  social_login:
+                    type: boolean
+                required:
+                  - id
+                  - name
+                  - profile
+                  - image_thumb_url
+                  - image_one_url
+                  - image_three_url
+                  - email
+                  - time_zone
+                  - social_login
+        '422':
+          description: invalid email
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  errors:
+                    type: object
+                    properties:
+                      email:
+                        type: array
+                        items:
+                          type: string
+                      current_password:
+                        type: array
+                        items:
+                          type: string
+                required:
+                  - errors
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                user:
+                  type: object
+                  properties:
+                    current_password:
+                      type: string
+                    email:
+                      type: string
+                  required:
+                    - current_password
+                    - email
+              required:
+                - user
   '/api/v1/account/following/{user_id}':
     get:
       summary: following
@@ -320,7 +399,6 @@ paths:
                       type: string
                   required:
                     - name
-                    - email
                     - time_zone
               required:
                 - user
@@ -342,7 +420,6 @@ paths:
                       type: string
                   required:
                     - name
-                    - email
                     - image
                     - time_zone
               required:
