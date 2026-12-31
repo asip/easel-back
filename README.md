@@ -19,7 +19,7 @@ Things you may want to cover:
 
 - Ruby version : 4.1
 - Rails version : 8.1
-- System dependencies : pnpm & postgresql & minio & imgproxy & valkey & libvips & direnv
+- System dependencies : pnpm & postgresql & silo & imgproxy & valkey & libvips & direnv
 - Deployment instructions
   - Run `bundle install --path vendor/bundle` to install the required Rubygems
   - Run `pnpm install` to install the required NPM packages
