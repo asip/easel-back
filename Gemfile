@@ -32,7 +32,7 @@ gem "stimulus-rails", "~> 1.3.4"
 gem "tzinfo-data", platforms: %i[windows jruby]
 
 # Reduces boot times through caching; required in config/boot.rb
-gem "bootsnap", "~> 1.27.1", require: false
+gem "bootsnap", "~> 1.27.2", require: false
 
 # vite integration
 gem "rails_vite", "~> 0.4.1"
@@ -68,7 +68,7 @@ gem "googleauth", "~> 1.18.0"
 gem "config", "~> 5.7.0"
 
 # paging
-gem "pagy", "~> 43.9.0"
+gem "pagy", "~> 43.9.1"
 
 # tags
 gem "no_fly_list", "0.8.0"
@@ -124,7 +124,7 @@ group :development do
   gem "ruby-lsp", "~> 0.26.11", require: false
 
   gem "brakeman", "~> 8.1.1", require: false
-  gem "reek", "~> 6.6.0", require: false
+  gem "reek", "~> 6.7.0", require: false
   gem "traceroute", "~> 0.8.1"
 
   gem "dockerfile-rails", "~>1.7.10"
