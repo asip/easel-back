@@ -21,8 +21,8 @@ importers:
         specifier: ^3.6.0-rc.21
         version: 3.6.0-rc.21
       lucide-static:
-        specifier: ^1.98.0
-        version: 1.98.0
+        specifier: ^1.97.0
+        version: 1.97.0
       toastify-js:
         specifier: ^1.12.0
         version: 1.12.0
@@ -1247,8 +1247,8 @@ packages:
     resolution: {integrity: sha512-i5hM0ZXY5JtjWdztpdosleuUR+K6aeGoSVFH/Z7lDjIqUnnBtE/2HtDUvlunLvWM1o/iGRUmjzV6mN1iDgtCyA==}
     engines: {node: 20 || >=22}
 
-  lucide-static@1.98.0:
-    resolution: {integrity: sha512-YNi1OLXN9j9iYeM/m+FjxvgR/JAij/WTh6VSvyer1ELrvx3bNG+FzeRrqzDLucpE+2k5MLRY5e14YeUK9jtvAg==}
+  lucide-static@1.97.0:
+    resolution: {integrity: sha512-7wm+LtQyc8zgtUk8aLjsEizjAj1wEwOjz1wPXkyJulrKFEcWXuvub2DvKUCyAvXqKhMCb/FEA9XST538kpDM7A==}
 
   magic-string@1.5.4:
     resolution: {integrity: sha512-h3hh94s2g376Fvz58EmyQopu6y+lwzlFt16iMSfhm8WY9NMCxbBszS/n6vrFU8HwZZOc+INayL+kqTi6wcOtPw==}
@@ -2610,7 +2610,7 @@ snapshots:
 
   lru-cache@11.6.8: {}
 
-  lucide-static@1.98.0: {}
+  lucide-static@1.97.0: {}
 
   magic-string@1.5.4:
     dependencies:
