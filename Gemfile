@@ -45,7 +45,7 @@ gem "aws-sdk-s3", "~> 1.251.0"
 gem "ruby-vips", "~> 2.3.0"
 gem "image_processing", "~> 2.3.4"
 gem "marcel", "~> 1.2.1"
-gem "shrine", "~> 3.12.1"
+gem "shrine", "~> 3.12.2"
 
 # image (processing) proxy
 gem "imgproxy", "~> 3.0.0", require: false
